@@ -41,4 +41,5 @@ func main() {
 
 	fmt.Println("Vote Recorded")
 	fmt.Println(newMp)
+	fmt.Println(mp)
 }
