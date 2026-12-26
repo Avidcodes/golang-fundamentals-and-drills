@@ -1,3 +1,3 @@
-module github.com/Avidcodes/golang-fundamentals-and-drills
+module CONTEXT
 
 go 1.27.3
